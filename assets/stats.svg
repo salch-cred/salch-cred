@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 116" width="1200" height="116" role="img" aria-label="374 upstream PRs, 68 merged, 12 shipped products, 25 stars">
+  <g font-family="'Helvetica Neue', Helvetica, Arial, sans-serif">
+    <g>
+      <rect x="8" y="9" width="276" height="92" rx="20" fill="#111111"/>
+      <rect x="0" y="0" width="276" height="92" rx="20" fill="#FFD84A" stroke="#111111" stroke-width="4"/>
+      <text x="22" y="52" font-size="40" font-weight="800" fill="#111111">374</text>
+      <text x="22" y="74" font-size="10" font-weight="800" letter-spacing="1.4" fill="#111111" fill-opacity="0.72">UPSTREAM PRS</text>
+    </g>
+    <g>
+      <rect x="316" y="9" width="276" height="92" rx="20" fill="#111111"/>
+      <rect x="308" y="0" width="276" height="92" rx="20" fill="#A78BFA" stroke="#111111" stroke-width="4"/>
+      <text x="330" y="52" font-size="40" font-weight="800" fill="#111111">58</text>
+      <text x="330" y="74" font-size="10" font-weight="800" letter-spacing="1.4" fill="#111111" fill-opacity="0.72">HERMES-AGENT COMMITS</text>
+    </g>
+    <g>
+      <rect x="624" y="9" width="276" height="92" rx="20" fill="#111111"/>
+      <rect x="616" y="0" width="276" height="92" rx="20" fill="#6FE3B5" stroke="#111111" stroke-width="4"/>
+      <text x="638" y="52" font-size="40" font-weight="800" fill="#111111">36</text>
+      <text x="638" y="74" font-size="10" font-weight="800" letter-spacing="1.4" fill="#111111" fill-opacity="0.72">ON MAIN</text>
+    </g>
+    <g>
+      <rect x="932" y="9" width="260" height="92" rx="20" fill="#111111"/>
+      <rect x="924" y="0" width="260" height="92" rx="20" fill="#FF9ECD" stroke="#111111" stroke-width="4"/>
+      <text x="946" y="52" font-size="40" font-weight="800" fill="#111111">10</text>
+      <text x="946" y="74" font-size="10" font-weight="800" letter-spacing="1.4" fill="#111111" fill-opacity="0.72">STARS Â· MEDIVAULT</text>
+    </g>
+  </g>
+</svg>
