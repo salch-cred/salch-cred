@@ -22,8 +22,8 @@
   <a href="https://x.com/salmanch_">
     <img src="https://img.shields.io/badge/X-@salmanch__-000000?style=flat-square&logo=x&logoColor=white" alt="X" />
   </a>
-  <a href="https://paymateagent.xyz">
-    <img src="https://img.shields.io/badge/Web-paymateagent.xyz-6366f1?style=flat-square&logo=vercel&logoColor=white" alt="PayMate" />
+  <a href="https://salch.is-a.dev/">
+    <img src="https://img.shields.io/badge/Web-salch.is--a.dev-6366f1?style=flat-square&logo=vercel&logoColor=white" alt="Website" />
   </a>
   <img src="https://img.shields.io/badge/Location-Mangaluru%2C%20India-1e293b?style=flat-square" alt="Mangaluru, India" />
 </div>
