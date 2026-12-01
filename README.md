@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="assets/banner.svg" width="100%" alt="Salman — AI/ML Engineer" />
+  <img src="assets/banner.svg" width="100%" alt="Mahammad Salman — AI/ML Engineer | Full-Stack Developer" />
 
   <br />
 
@@ -13,11 +13,24 @@
     <img src="https://img.shields.io/badge/Official_Plugins_PRs-65%2B-10b981?style=for-the-badge&logo=probot&logoColor=white" alt="65+ Plugin PRs" />
   </a>
   <img src="https://img.shields.io/badge/Catalog_Plugins-12%2B-f59e0b?style=for-the-badge&logo=sparkles&logoColor=white" alt="12+ Catalog Plugins" />
+
+  <br /><br />
+
+  <a href="mailto:salmanchamumu@gmail.com">
+    <img src="https://img.shields.io/badge/Email-salmanchamumu%40gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Email" />
+  </a>
+  <a href="https://x.com/salmanch_">
+    <img src="https://img.shields.io/badge/X-@salmanch__-000000?style=flat-square&logo=x&logoColor=white" alt="X" />
+  </a>
+  <a href="https://paymateagent.xyz">
+    <img src="https://img.shields.io/badge/Web-paymateagent.xyz-6366f1?style=flat-square&logo=vercel&logoColor=white" alt="PayMate" />
+  </a>
+  <img src="https://img.shields.io/badge/Location-Mangaluru%2C%20India-1e293b?style=flat-square" alt="Mangaluru, India" />
 </div>
 
 <br />
 
-> **Full-stack & AI/ML Engineer** building the infrastructure underneath autonomous agents — settlement rails, permission layers, adjudication, and runtime reliability.
+> **AI/ML & Full-Stack Engineer** building agent infrastructure: settlement rails, permission layers, and reliability work for long-running systems. Upstream contributor to **Nous Research Hermes Agent** across the gateway, tool execution, state, and desktop layers. MCA candidate in AI/ML Engineering & Data Science.
 
 <br />
 
@@ -25,32 +38,31 @@
 
 <br />
 
-<div align="center"><img src="assets/sec-01.svg" width="100%" alt="01 — Now" /></div>
+<div align="center"><img src="assets/sec-01.svg" width="100%" alt="01 — Projects & Experience" /></div>
 
 <br />
 
-| Project | Role | Status |
+### Open Source — Nous Research · Hermes Agent (`Jul 2026 – Present`)
+- **94+ commits** on `NousResearch/hermes-agent` (**Top 35 contributor**), **65+ PRs** on `hermes-official-plugins`, and **12+ plugins** in the Hermes plugin catalog.
+- Hardened gateway lifecycle in Python: durable startup-failure stamps, unprovable-ownership handling for restart loops, liveness probe diagnostics, and stale system-service update guards (`#161752`).
+- Bounded tool availability probes, detached Windows worker stdin pipes (`#161798`), bounded Discord disconnect cancellation (`#161790`), and scoped git force-push approval patterns.
+- Improved SQLite state and cron reliability, stable tool identity for display rows, and published **10 standalone Hermes skills** for monitoring and digests.
+
+### Featured Projects
+
+| Project | Stack | Highlights |
 | :--- | :--- | :--- |
-| **[Hermes Agent](https://github.com/NousResearch/hermes-agent)** — agent runtime & plugin catalog | Upstream Contributor | **94+ commits** · Top 35 contributor |
-| **[Hermes Official Plugins](https://github.com/NousResearch/hermes-official-plugins)** — official platform & tool plugins | Upstream Contributor | **65+ PRs** · hardening & reliability |
-| **PayMate** — non-custodial USDC billing rail for agents | Author | Live on GOAT mainnet |
-| **MediVault** — private AI health vault on 0G | Author | Live · ERC-7857 contract on mainnet |
-| **GenLayer Adjudication** — evidence-first verdict contracts | Author | 4 protocols shipped |
+| **[PayMate](https://paymateagent.xyz)** | `Next.js` · `TypeScript` · `Solidity` · `x402` · `PostgreSQL` · `Mistral` | Non-custodial USDC invoicing & x402 pay-per-use billing for AI agents live on GOAT mainnet, with escrow contracts, ERC-8004 reputation credentials, LLM dispute arbitration, and an idempotent relayer ledger |
+| **MediVault** | `TypeScript` · `Solidity` · `0G` · `ERC-7857` | Private AI health vault with client-side encryption and ERC-7857 records, live on mainnet |
+| **GenLayer Adjudication** | `GenLayer` · `TypeScript` · `LLM consensus` | Shipped 4 protocols (**Veritas**, **PolicyCourt**, **AeroSure**, **AgentPassport**) running LLM consensus inside contracts for fact-checking, disputes, insurance, and bounties |
+| **Cat Wallet** | `Next.js` · `TypeScript` · `Solidity` · `Hardhat` | Telegram-native wallet with onboarding, swaps, staking, payments, smart contracts, and liquidity pools |
+| **Client Systems** | `Next.js` · `TypeScript` · `PostgreSQL` | Production software for two businesses: travel company website + ERP + desktop billing app, and hardware store site + admin console + billing POS |
 
 <br />
 
 <div align="center"><img src="assets/sec-02.svg" width="100%" alt="02 — Hermes Agent" /></div>
 
 <br />
-
-Hermes is an agent runtime with desktop apps, gateways, channels, sandboxes, memory, and a plugin catalog. My upstream work focuses on production reliability:
-
-- **Gateway & Process Lifecycle:** Fixing stale PID / `--replace` deadlocks, bounding async task cancellation (`#161790`), detaching Windows worker stdin pipes (`#161798`), and preventing stale system-service restarts during updates (`#161752`).
-- **Windows & Cross-Platform Hardening:** Non-ASCII profile paths, MSYS2/Cygwin `bash -c` truncation, Windows `System32` tool resolution, and `taskkill` timeout/fallback handling.
-- **State & Storage Reliability:** SQLite WAL-lock safety, kanban summary/archive backfills, and corrupt JSON/null-field resilience across `teams-pipeline`, `feishu`, `qqbot`, `homeassistant`, `weixin`, `google-meet`, `spotify`, `langfuse`, and `memory-wiki`.
-- **Plugin Catalog:** 12+ plugins published to `hermes-agent`'s plugin catalog (`aftercare`, `calm-mode`, `deja-fix`, `language-lock`, `shadow`, and more).
-
-### Recent Upstream Highlights
 
 | PR | Area | What it fixes |
 | :--- | :--- | :--- |
@@ -68,11 +80,10 @@ Hermes is an agent runtime with desktop apps, gateways, channels, sandboxes, mem
 
 <br />
 
-<div align="center">
-  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
-  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" />
-  <img src="https://img.shields.io/badge/Solidity-363636?style=flat-square&logo=solidity&logoColor=white" alt="Solidity" />
-  <img src="https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white" alt="SQLite" />
-  <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker" />
-  <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" alt="Git" />
-</div>
+### Skills & Education
+
+- **Languages:** Python, TypeScript, JavaScript, SQL, Solidity, Move, Rust, Bash
+- **AI & Agents:** PyTorch, TensorFlow, scikit-learn, pandas, NumPy, Hugging Face, LlamaIndex, RAG, MCP, ACP, x402, tool calling, memory stores, sandboxes
+- **Web, Data & Cloud:** React, Next.js, Node.js, FastAPI, Flask, Express, GraphQL, tRPC, PostgreSQL, Redis, SQLite, MongoDB, pgvector, ClickHouse, Docker, GitHub Actions, Vercel, Cloudflare Workers, Linux, Terraform
+- **Web3 & Testing:** Hardhat, Foundry, viem, wagmi, EVM, ERC-8004, ERC-7857 · Pytest, Vitest, Playwright
+- **Education:** MCA in AI/ML Engineering & Data Science (Yenepoya University, in progress) · BCA in Software Development & Web Design (Srinivas University, completed)
